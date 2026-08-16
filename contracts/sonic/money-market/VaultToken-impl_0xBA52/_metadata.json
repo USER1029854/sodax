@@ -1,0 +1,60 @@
+{
+  "ContractName": "VaultToken",
+  "CompilerVersion": "v0.8.28+commit.7893614a",
+  "EVMVersion": "cancun",
+  "OptimizationUsed": "1",
+  "Runs": "200",
+  "LicenseType": "",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "",
+  "_source_address": "0xBA5208C1EE558c8e150Bf9A0CF6CC4b43Cdbbee8",
+  "_chain": "sonic",
+  "settings": {
+    "remappings": [
+      "@openzeppelin-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+      "@openzeppelin/=lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/",
+      "@pythnetwork/=lib/pyth-sdk-solidity/",
+      "@money-market/=contracts/moneyMarket/src/",
+      "@money-market-scripts/=contracts/moneyMarket/scripts/",
+      "@money-market-tests/=contracts/moneyMarket/tests/",
+      "@contracts/=contracts/",
+      "solidity-utils/=lib/solidity-utils/src/",
+      "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+      "@openzeppelin/contracts/=lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/",
+      "ds-test/=lib/solmate/lib/ds-test/src/",
+      "erc4626-tests/=lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+      "forge-std/=lib/forge-std/src/",
+      "halmos-cheatcodes/=lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+      "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+      "openzeppelin-contracts/=lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/",
+      "pyth-sdk-solidity/=lib/pyth-sdk-solidity/",
+      "solmate/=lib/solmate/src/"
+    ],
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "metadata": {
+      "useLiteralContent": false,
+      "bytecodeHash": "ipfs",
+      "appendCBOR": true
+    },
+    "outputSelection": {
+      "*": {
+        "*": [
+          "evm.bytecode",
+          "evm.deployedBytecode",
+          "devdoc",
+          "userdoc",
+          "metadata",
+          "abi"
+        ]
+      }
+    },
+    "evmVersion": "cancun",
+    "viaIR": false,
+    "libraries": {}
+  },
+  "language": "Solidity"
+}

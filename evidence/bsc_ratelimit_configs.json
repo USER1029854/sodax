@@ -1,0 +1,42 @@
+{
+  "native/BNB": {
+    "token": "0x0000000000000000000000000000000000000000",
+    "ratePerSecond": "2854699308333333",
+    "lastUpdated": "1786896332",
+    "available": "102297271585589384719",
+    "maxAvailable": "102769175100000000000",
+    "available_now": "102769175100000000000"
+  },
+  "USDT": {
+    "token": "0x55d398326f99059fF775485246999027B3197955",
+    "ratePerSecond": "0",
+    "lastUpdated": "0",
+    "available": "0",
+    "maxAvailable": "0",
+    "available_now": "0"
+  },
+  "USDC": {
+    "token": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d",
+    "ratePerSecond": "0",
+    "lastUpdated": "0",
+    "available": "0",
+    "maxAvailable": "0",
+    "available_now": "0"
+  },
+  "ETH": {
+    "token": "0x2170Ed0880ac9A755fd29B2688956BD959F933F8",
+    "ratePerSecond": "0",
+    "lastUpdated": "0",
+    "available": "0",
+    "maxAvailable": "0",
+    "available_now": "0"
+  },
+  "BTCB": {
+    "token": "0x7130d2A12B9BCbFAe4f2634d864A1Ee1Ce3Ead9c",
+    "ratePerSecond": "0",
+    "lastUpdated": "0",
+    "available": "0",
+    "maxAvailable": "0",
+    "available_now": "0"
+  }
+}

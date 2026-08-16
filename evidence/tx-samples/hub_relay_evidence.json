@@ -1,0 +1,46 @@
+{
+  "bridge_request_total": 17,
+  "bridge_request_samples": [
+    {
+      "dstChainId": 728126428,
+      "dstAddress": "0x0728126428000000000000000000000000000000",
+      "payload": "0xf850940728126428000000000000000000000000000002946382d6ccd780758c5e8a6123c33ee8f4472f96efa000000000000000000000000019ad984c9cc39225b01cf42839dec5cb5e0ea780835b881180",
+      "tx": "0xa74c35745be9a66e252486f1edaf2dfe0c096de104dc09a3637544b7d5c09a5d",
+      "block": 77518115
+    },
+    {
+      "dstChainId": 66,
+      "dstAddress": "0x0066000000000000000000000000000000000000",
+      "payload": "0xf850940066000000000000000000000000000000000003948f22eb4ad898d915938522d32931d54eb1369665a00000000000000000000000004e5ec81979ebb3be0363eee889c32a4dae438ca48316e18880",
+      "tx": "0xbf2c4a065b871ca2e27b340394b7010bc35948bd5a051c2bf3cf391312e4b002",
+      "block": 77534143
+    },
+    {
+      "dstChainId": 66,
+      "dstAddress": "0x0066000000000000000000000000000000000000",
+      "payload": "0xf850940066000000000000000000000000000000000001946382d6ccd780758c5e8a6123c33ee8f4472f96efa00000000000000000000000004e5ec81979ebb3be0363eee889c32a4dae438ca483150eaa80",
+      "tx": "0x2a355065298526078b3d357a1138fbb66ac936354f8d2245edcec924744d24a8",
+      "block": 77534198
+    }
+  ],
+  "hub_message_samples": [
+    {
+      "srcChainId": 146,
+      "srcAddress": "0x60c5681bd1db4e50735c4ca3386005a4ba4937c0",
+      "connSn": 201677,
+      "dstChainId": 6,
+      "dstAddress": "0x5bdd1e1c5173f4c912cc919742fb94a55ecfaf86",
+      "payloadLen": 70,
+      "tx": "0x44ae066597194ecd0948e69d2cc4ac1b6f44cc437c01f8fb3a8492d256a06d88"
+    },
+    {
+      "srcChainId": 146,
+      "srcAddress": "0x60c5681bd1db4e50735c4ca3386005a4ba4937c0",
+      "connSn": 201678,
+      "dstChainId": 24,
+      "dstAddress": "0x348be44f63a458be9c1b13d6fd8e99048f297bc3",
+      "payloadLen": 74,
+      "tx": "0x2abbef5c960bf2ed18b82bce21cb74f66f406afbaacbccc3663d4b70c163d708"
+    }
+  ]
+}

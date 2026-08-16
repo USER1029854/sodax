@@ -1,0 +1,14 @@
+{
+  "_note": "Live balances of BNB SpokeAssetManager 0x348BE44F63A458be9C1b13D6fD8e99048F297Bc3, read 2026-08-16. USD is rough (indicative prices).",
+  "holdings": [
+    {"symbol":"BNB (native)","address":"0x0000000000000000000000000000000000000000","balance":340.768611,"decimals":18},
+    {"symbol":"ETH","address":"0x2170Ed0880ac9A755fd29B2688956BD959F933F8","balance":84.140926,"decimals":18},
+    {"symbol":"USDT","address":"0x55d398326f99059fF775485246999027B3197955","balance":24022.30148,"decimals":18},
+    {"symbol":"USDC","address":"0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d","balance":19330.317797,"decimals":18},
+    {"symbol":"BTCB","address":"0x7130d2A12B9BCbFAe4f2634d864A1Ee1Ce3Ead9c","balance":0.3175,"decimals":18},
+    {"symbol":"USD1","address":"0x8d0D000Ee44948FC98c9B98A4FA4921476f08B0d","balance":0.7637,"decimals":18},
+    {"symbol":"CAKE","address":"0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82","balance":0.1904,"decimals":18}
+  ],
+  "rate_limited": "Only native BNB has an active RateLimit (ratePerSecond>0). USDT/USDC/ETH/BTCB have ratePerSecond=0 => no cap.",
+  "tvl_note": "On-chain BNB-only holdings ~= $0.5-0.7M at indicative prices; the quoted $1.481M likely aggregates BNB+Arbitrum+Base (and/or different pricing). Not reproduced from BNB alone."
+}

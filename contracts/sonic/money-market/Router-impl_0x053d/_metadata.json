@@ -1,0 +1,73 @@
+{
+  "ContractName": "Router",
+  "CompilerVersion": "v0.8.33+commit.64118f21",
+  "EVMVersion": "osaka",
+  "OptimizationUsed": "1",
+  "Runs": "200",
+  "LicenseType": "",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "",
+  "_source_address": "0x053d3e1b30898AC7e366E8FfF3cEe3C9b23f5af1",
+  "_chain": "sonic",
+  "settings": {
+    "remappings": [
+      "@openzeppelin-upgradeable/proxy/=lib/openzeppelin-contracts-upgradeable/contracts/proxy/",
+      "@openzeppelin-upgradeable/access/=lib/openzeppelin-contracts-upgradeable/contracts/access/",
+      "@openzeppelin-upgradeable/token/=lib/openzeppelin-contracts-upgradeable/contracts/token/",
+      "@openzeppelin-upgradeable/utils/=lib/openzeppelin-contracts-upgradeable/contracts/utils/",
+      "openzeppelin-contracts/contracts/=lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/",
+      "@openzeppelin/token/=lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/token/",
+      "@openzeppelin/proxy/=lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/proxy/",
+      "@openzeppelin/access/=lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/access/",
+      "@openzeppelin/interfaces/=lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/interfaces/",
+      "@openzeppelin/utils/=lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/",
+      "@openzeppelin/governance/=lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/governance/",
+      "@openzeppelin-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+      "@openzeppelin/contracts/=lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/",
+      "@layerzerolabs/lz-evm-oapp-v2/=lib/LayerZero-v2/packages/layerzero-v2/evm/oapp/",
+      "@layerzerolabs/lz-evm-protocol-v2/=lib/LayerZero-v2/packages/layerzero-v2/evm/protocol/",
+      "@layerzerolabs/lz-evm-messagelib-v2/=lib/LayerZero-v2/packages/layerzero-v2/evm/messagelib/",
+      "@pythnetwork/=lib/pyth-sdk-solidity/",
+      "@money-market/=contracts/moneyMarket/src/",
+      "@money-market-scripts/=contracts/moneyMarket/scripts/",
+      "@money-market-tests/=contracts/moneyMarket/tests/",
+      "@contracts/=contracts/",
+      "solidity-utils/=lib/solidity-utils/src/",
+      "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+      "LayerZero-v2/=lib/LayerZero-v2/",
+      "balancer-v3-monorepo/=lib/balancer-v3-monorepo/",
+      "ds-test/=lib/solmate/lib/ds-test/src/",
+      "erc4626-tests/=lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+      "forge-std/=lib/forge-std/src/",
+      "halmos-cheatcodes/=lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+      "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+      "pyth-sdk-solidity/=lib/pyth-sdk-solidity/",
+      "solmate/=lib/solmate/src/"
+    ],
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "metadata": {
+      "useLiteralContent": false,
+      "bytecodeHash": "ipfs",
+      "appendCBOR": true
+    },
+    "outputSelection": {
+      "*": {
+        "*": [
+          "evm.bytecode",
+          "evm.deployedBytecode",
+          "devdoc",
+          "userdoc",
+          "metadata",
+          "abi"
+        ]
+      }
+    },
+    "evmVersion": "osaka",
+    "viaIR": false
+  },
+  "language": "Solidity"
+}

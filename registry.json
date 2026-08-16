@@ -1,0 +1,74 @@
+{
+  "system": "SODAX — hub-and-spoke cross-chain bridge + money market",
+  "hub_chain": {"name": "Sonic", "evm_chain_id": 146, "internal_sodax_id": null},
+  "generated": "2026-08-16",
+  "target": {
+    "address": "0x348BE44F63A458be9C1b13D6fD8e99048F297Bc3",
+    "chain": "BNB Chain (56)",
+    "role": "SpokeAssetManager (ERC1967 UUPS proxy) — holds spoke-side deposits (~$1.48M)",
+    "internal_sodax_chain_id": 4
+  },
+  "internal_chain_ids": {
+    "1": "non-EVM spoke (32-byte manager 0x914cfa...09c) — Connection mode (likely ICON)",
+    "2": "EVM spoke 0x39e77f86c1b1f3fbab362a82b49d2e86c09659b4 — Connection mode",
+    "4": "BNB spoke 0x348BE4...7Bc3 — Connection mode (TARGET)",
+    "5": "spoke 0x348BE4...7Bc3 (same addr as BNB) — Connection mode (duplicate/legacy registration)",
+    "6": "EVM spoke 0x5bdd1e1c5173f4c912cc919742fb94a55ecfaf86 — Connection mode",
+    "23": "Arbitrum spoke 0x348BE4...7Bc3 — Connection mode",
+    "30": "Base spoke 0x348BE4...7Bc3 — Connection mode",
+    "66": "MPC-mode chain (placeholder manager 0x0066..0000)",
+    "728126428": "Tron — MPC-mode (placeholder manager 0x0728126428..0000)"
+  },
+  "contracts": {
+    "bsc": {
+      "SpokeAssetManager_proxy":   {"addr":"0x348BE44F63A458be9C1b13D6fD8e99048F297Bc3","kind":"ERC1967Proxy","verified":true,"impl_live":"0x79f9b344bb64af1e89b0c3d20ded4f299f4ff262","src":"contracts/bsc/SpokeAssetManager-proxy_0x348B"},
+      "SpokeAssetManager_impl":    {"addr":"0x79f9b344bb64af1e89b0c3d20ded4f299f4ff262","kind":"SpokeAssetManager","verified":true,"src":"contracts/bsc/SpokeAssetManager-impl_0x79f9"},
+      "Connection_proxy":          {"addr":"0xA143488cDc5B74B366231E6A4d5a55A2D9Dc8484","kind":"ERC1967Proxy","verified":true,"impl_live":"0xFA5859156bce2617D7152DbD8108fd81eCb96C2A"},
+      "Connection_impl_LIVE":      {"addr":"0xFA5859156bce2617D7152DbD8108fd81eCb96C2A","kind":"ConnectionV3+withdrawFee","verified":false,"recovered":"recovered/bsc-connection-0xFA58","note":"UNVERIFIED live impl; 99.1% byte-identical to verified Arb/Base ConnectionV3 (0x0287/0x6958)"},
+      "Connection_impl_cached_ref":{"addr":"0x88f03d1b4e84fb6ed54dffadc609d724e324ab02","kind":"ConnectionV3 (older, no withdrawFee)","verified":true,"src":"contracts/bsc/Connection-impl-ConnectionV3-VERIFIED-REFERENCE_0x88f0","note":"Etherscan STALE cached impl — NOT the live code"},
+      "RateLimit_proxy":           {"addr":"0x36134A03dcD03Bbe858B8F7ED28a71AAC608F9E7","kind":"ERC1967Proxy","verified":true,"impl_live":"0x0a157465b73a194f02740013932269505f58c319"},
+      "RateLimit_impl":            {"addr":"0x0a157465b73a194f02740013932269505f58c319","kind":"RateLimit","verified":true,"src":"contracts/bsc/RateLimit-impl_0x0a15"},
+      "Owner_Safe":                {"addr":"0x36BB43bED1338Ab7D9F07e06bF5e330D4FdBfd6f","kind":"Gnosis SafeL2 1.4.1","verified":true,"threshold":"2-of-3","owners":["0x749B50a054fe23b497F10850239e50335247F030","0x0A3BFaceE82650fD7E538829842aAE97c40c8bb2","0x9920c45570dC76ACb48b215308B7D3791E3518ce"]},
+      "RateLimit_owner_EOA":       {"addr":"0x6be3a4aFBD5983604385bCBA71AAA3645918E2E2","kind":"EOA","note":"current RateLimit owner (single key); pendingOwner=Safe 0x36BB (transfer not yet accepted)"},
+      "Validators_2of2":           {"addrs":["0xDcadE7FA0ab482a7e6DE2eb2D8f7B1ed9174b7c1","0x711572aF5a92BdAFc97c65eA3f6B2619703038a2"],"kind":"off-chain signing keys (EOAs, txCount=0)","threshold":2}
+    },
+    "sonic": {
+      "HubAssetManager_proxy":     {"addr":"0x60c5681bd1db4e50735c4ca3386005a4ba4937c0","kind":"ERC1967Proxy","verified":true,"impl_live":"0xe71aac9f87f9b8d4ddd8aeea62a8a79853e2e843"},
+      "HubAssetManager_impl":      {"addr":"0xe71aac9f87f9b8d4ddd8aeea62a8a79853e2e843","kind":"AssetManager (MPC-relay enabled)","verified":true,"src":"contracts/sonic/HubAssetManager-impl_0xe71a"},
+      "HubConnection_proxy":       {"addr":"0x4555aC13D7338D9E671584C1D118c06B2a3C88eD","kind":"ERC1967Proxy(unflagged)","verified":false,"impl_live":"0xAa3b19243e10A22b6Ce9A3C45554ED6AF8492B61"},
+      "HubConnection_impl":        {"addr":"0xAa3b19243e10A22b6Ce9A3C45554ED6AF8492B61","kind":"ConnectionV3","verified":true,"src":"contracts/sonic/HubConnection-impl_0xAa3b"},
+      "WalletFactory_proxy":       {"addr":"0xA0ed3047D358648F2C0583B415CffCA571FDB544","kind":"ERC1967Proxy","verified":true,"impl_live":"0x0b45be992010f95d428C03Cc67751827ed65Cf9A"},
+      "WalletFactory_impl":        {"addr":"0x0b45be992010f95d428C03Cc67751827ed65Cf9A","kind":"WalletFactory (CREATE3 beacon)","verified":true,"src":"contracts/sonic/WalletFactory-impl_0x0b45"},
+      "Wallet_impl":               {"addr":"0xB4C26D67F2D35C96E87cc6f074bDC8b1905fB59e","kind":"Wallet (arbitrary-call executor)","verified":true,"src":"contracts/sonic/Wallet-impl_0xB4C2"},
+      "AssetToken_impl":           {"addr":"0xaEcBEE3F1e3dFdF819357A4537dA8d00f4140F07","kind":"AssetToken (UUPS ERC20, decimals=0)","verified":false,"recovered":"recovered/sonic-assettoken-0xaEcB","note":"UNVERIFIED; all selectors match verified AssetToken.sol in hub bundle"},
+      "MPC_callers":               {"addrs":["0x17a298d6782c173FBD196a60AC22323abe87168D","0x47502d1F89b6628d285505873Da756736579d984"],"kind":"EOAs (active, txCount=20)","note":"isMpcCaller=true — can mint hub assets for MPC-mode chains with NO signature check"},
+      "hub_asset_tokens_bnb": {
+        "native_BNB":"0x13b70564b1ec12876B20FAb5D1Bb630311312f4f",
+        "USDT":"0x627c7369e9cfb99E11Ee7163efb23F12bFd8Cce6",
+        "USDC":"0x9D58508AD10d34048a11640735Ca5075bbA07b35",
+        "ETH":"0x57fC2aC5701e463ae261AdBd6C99FBeB48Ce5293",
+        "BTCB":"0xD8A24c71FEa5bB81c66C01e532dE7d9B11e13905"
+      },
+      "money_market": {
+        "Router_proxy":  {"addr":"0xc3391bDEcf3f5c40bF2E1B30606B60d3f22bf962","impl":"0x053d3e1b30898AC7e366E8FfF3cEe3C9b23f5af1","kind":"Router","verified":true,"owner":"EOA 0xB67e39bF9306728D326f7C560159974208748C87","src":"contracts/sonic/money-market/Router-impl_0x053d"},
+        "VaultToken_proxy":{"addr":"0xbDf1F453FCB61424011BBDDCB96cFDB30f3Fe876","impl":"0xBA5208C1EE558c8e150Bf9A0CF6CC4b43Cdbbee8","kind":"VaultToken","verified":true,"owner":"Safe 0x36BB","src":"contracts/sonic/money-market/VaultToken-impl_0xBA52"},
+        "Intent_Solver_proxy":{"addr":"0x6382D6ccD780758C5e8A6123c33ee8F4472F96ef","impl":"0xA5e028eA28E1B4E9538ed6ACf82d6b8C8D64FbE0","kind":"Intents/Solver (Ownable2Step+UUPS)","verified":false,"owner":"Safe 0x36BB","recovered":"recovered/sonic-intent-0x6382D6","note":"UNVERIFIED; refs assetManager+walletFactory; intentStates(bytes32)"}
+      }
+    },
+    "arbitrum": {
+      "SpokeAssetManager_proxy":{"addr":"0x348BE44F63A458be9C1b13D6fD8e99048F297Bc3","impl_live":"0x6BC8C37cba91F76E68C9e6d689A9C21E4d32079B","internal_id":23},
+      "SpokeAssetManager_impl": {"addr":"0x6BC8C37cba91F76E68C9e6d689A9C21E4d32079B","kind":"SpokeAssetManager","verified":true,"src":"contracts/arbitrum/SpokeAssetManager-impl_0x6BC8"},
+      "Connection_proxy":       {"addr":"0x4555aC13D7338D9E671584C1D118c06B2a3C88eD","impl_live":"0x0287e6bB3511cCF4435906F27616c01791d69c42"},
+      "Connection_impl":        {"addr":"0x0287e6bB3511cCF4435906F27616c01791d69c42","kind":"ConnectionV3","verified":true,"src":"contracts/arbitrum/Connection-impl-ConnectionV3_0x0287"},
+      "RateLimit_proxy":        {"addr":"0x3919f86cB8dE6c5b9d8c6B2be6361D6b9029038C","impl_live":"0xeCef079897b633b04c5E9A290e1C567d399A8a4b"},
+      "RateLimit_impl":         {"addr":"0xeCef079897b633b04c5E9A290e1C567d399A8a4b","kind":"RateLimit","verified":true,"src":"contracts/arbitrum/RateLimit-impl_0xeCef"}
+    },
+    "base": {
+      "SpokeAssetManager_proxy":{"addr":"0x348BE44F63A458be9C1b13D6fD8e99048F297Bc3","impl_live":"0x79F9B344bB64aF1E89B0C3d20ded4f299F4ff262","internal_id":30,"note":"same impl code as BNB"},
+      "Connection_proxy":       {"addr":"0x4555aC13D7338D9E671584C1D118c06B2a3C88eD","impl_live":"0x6958a4CBFe11406E2a1c1d3a71A1971aD8B3b92F"},
+      "Connection_impl":        {"addr":"0x6958a4CBFe11406E2a1c1d3a71A1971aD8B3b92F","kind":"ConnectionV3","verified":true,"src":"contracts/base/Connection-impl-ConnectionV3_0x6958"},
+      "RateLimit_proxy":        {"addr":"0x674A76BE36eE36f201df3F918fe0d30AC969FFaB","impl_live":"0xEd6a8c0Bdbd99C7C902bE9837ccA9CEd6cBbeddD"},
+      "RateLimit_impl":         {"addr":"0xEd6a8c0Bdbd99C7C902bE9837ccA9CEd6cBbeddD","kind":"RateLimit","verified":true,"src":"contracts/base/RateLimit-impl_0xEd6a"}
+    }
+  }
+}

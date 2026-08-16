@@ -1,0 +1,100 @@
+[
+  {
+    "sig": "updateValidators(bytes[],uint8)",
+    "from": "0x00000000000000000000000000000000DeaDBeef",
+    "result": "REVERT",
+    "reason": "custom error OwnableUnauthorizedAccount(address)",
+    "label": "Connection.updateValidators from unpriv (expect onlyOwner)"
+  },
+  {
+    "sig": "setValidatorThreshold(uint8)",
+    "from": "0x00000000000000000000000000000000DeaDBeef",
+    "result": "REVERT",
+    "reason": "custom error selector 0x118cdaa7",
+    "label": "Connection.setValidatorThreshold(1) from unpriv (expect onlyOwner)"
+  },
+  {
+    "sig": "withdrawFee()",
+    "from": "0x00000000000000000000000000000000DeaDBeef",
+    "result": "REVERT",
+    "reason": "custom error OwnableUnauthorizedAccount(address)",
+    "label": "Connection.withdrawFee() from unpriv (guard?)"
+  },
+  {
+    "sig": "upgradeToAndCall(address,bytes)",
+    "from": "0x00000000000000000000000000000000DeaDBeef",
+    "result": "REVERT",
+    "reason": "rpc eth_call failed: {'code': -32001, 'message': \"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access,",
+    "label": "Connection.upgradeToAndCall from unpriv (expect onlyOwner)"
+  },
+  {
+    "sig": "verifyMessage(uint256,bytes,uint256,bytes,bytes[])",
+    "from": "0x00000000000000000000000000000000DeaDBeef",
+    "result": "REVERT",
+    "reason": "Error(string): Not enough signatures passed",
+    "label": "Connection.verifyMessage EMPTY sigs from unpriv (expect not-enough-sigs)"
+  },
+  {
+    "sig": "verifyMessage(uint256,bytes,uint256,bytes,bytes[])",
+    "from": "0x00000000000000000000000000000000DeaDBeef",
+    "result": "REVERT",
+    "reason": "Error(string): Invalid signature 'v' value",
+    "label": "Connection.verifyMessage 2 GARBAGE sigs from unpriv (expect invalid/insufficient)"
+  },
+  {
+    "sig": "sendMessage(uint256,bytes,bytes)",
+    "from": "0x00000000000000000000000000000000DeaDBeef",
+    "result": "SUCCESS",
+    "return": "0x",
+    "label": "Connection.sendMessage from unpriv (open?)"
+  },
+  {
+    "sig": "recvMessage(uint256,bytes,uint256,bytes,bytes[])",
+    "from": "0x00000000000000000000000000000000DeaDBeef",
+    "result": "REVERT",
+    "reason": "Error(string): Not enough signatures passed",
+    "label": "Spoke.recvMessage EMPTY sigs from unpriv (expect revert@verify)"
+  },
+  {
+    "sig": "recvMessage(uint256,bytes,uint256,bytes,bytes[])",
+    "from": "0x00000000000000000000000000000000DeaDBeef",
+    "result": "REVERT",
+    "reason": "rpc eth_call failed: {'code': -32001, 'message': \"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access,",
+    "label": "Spoke.recvMessage GARBAGE sigs from unpriv (expect revert)"
+  },
+  {
+    "sig": "setConnection(address)",
+    "from": "0x00000000000000000000000000000000DeaDBeef",
+    "result": "REVERT",
+    "reason": "custom error selector 0x118cdaa7",
+    "label": "Spoke.setConnection from unpriv (expect onlyOwner)"
+  },
+  {
+    "sig": "setRateLimit(address)",
+    "from": "0x00000000000000000000000000000000DeaDBeef",
+    "result": "REVERT",
+    "reason": "custom error selector 0x118cdaa7",
+    "label": "Spoke.setRateLimit from unpriv (expect onlyOwner)"
+  },
+  {
+    "sig": "transfer(address,bytes,uint256,bytes)",
+    "from": "0x00000000000000000000000000000000DeaDBeef",
+    "result": "REVERT",
+    "reason": "custom error selector 0x11011294",
+    "label": "Spoke.transfer(native,to,1,'') from unpriv value=0 (expect InsufficientValue)"
+  },
+  {
+    "sig": "upgradeToAndCall(address,bytes)",
+    "from": "0x00000000000000000000000000000000DeaDBeef",
+    "result": "REVERT",
+    "reason": "custom error OwnableUnauthorizedAccount(address)",
+    "label": "Connection.upgradeToAndCall(dead,'') from unpriv (expect onlyOwner)"
+  },
+  {
+    "sig": "recvMessage(uint256,bytes,uint256,bytes,bytes[])",
+    "from": "0x00000000000000000000000000000000DeaDBeef",
+    "result": "REVERT",
+    "reason": "Error(string): Invalid signature 'v' value",
+    "label": "Spoke.recvMessage 2 GARBAGE sigs from unpriv (expect revert)"
+  }
+]
