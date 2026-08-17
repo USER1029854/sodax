@@ -50,6 +50,7 @@ warned. Deposits/withdrawals round-trip through the Sonic hub, which mints/burns
 | [`docs/05_OFFCHAIN_COMPONENTS.md`](docs/05_OFFCHAIN_COMPONENTS.md) | validators, NEAR MPC, relayer, hub chain — decisions + evidence |
 | [`docs/06_INTEGRITY_CHECKS.md`](docs/06_INTEGRITY_CHECKS.md) | upstream diffs (OZ/Safe) and cross-chain bytecode equivalence |
 | [`docs/07_RECOVERED_BEHAVIOR.md`](docs/07_RECOVERED_BEHAVIOR.md) | the unverified contracts, recovered from bytecode + simulation |
+| [`docs/08_SECURITY_AUDIT.md`](docs/08_SECURITY_AUDIT.md) | **security audit**: verdict, full entry-point enumeration, state-dependency/composition map, off-chain boundary |
 
 ## Layout
 ```
